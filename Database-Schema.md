@@ -32,10 +32,22 @@
 | column name | data type | details |
 | ---- | ------ | ----- |
 | id | string | not null, primary key |
-| event_id | string | not null, indexed |
+| event_id | string | not null, indexed, unique [liker_id] |
 | liker_id | string | not null, indexed |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+
+### `follows`
+
+| column name | data type | details |
+| ---- | ------ | ----- |
+| id | string | not null, primary key |
+| creator_id | string | not null, indexed, unique [follower_id]|
+| follower_id | string | not null, indexed |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+
 
 
 
