@@ -4,7 +4,7 @@
 
 | column name | data type | details |
 | ---- | ------ | ----- |
-| id | string | not null, primary key |
+| id | bigint | not null, primary key |
 | username | string | not null, indexed, unique |
 | email | string | not null |
 | password_digest | string | not null |
@@ -17,8 +17,8 @@
 
 | column name | data type | details |
 | ---- | ------ | ----- |
-| id | string | not null, primary key |
-| author_id | string | not null, indexed |
+| id | bigint | not null, primary key |
+| author_id | bigint | not null, indexed |
 | title | string | not null, indexed |
 | description | string |  |
 | location | string | not null, indexed |
@@ -26,14 +26,24 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
+### `tickets`
+
+| column name | data type | details |
+| ---- | ------ | ----- |
+| id | bigint | not null, primary key |
+| event_title | string | not null, primary key |
+| event_id | bigint | not null, indexed |
+| owner_id | bigint | not null, indexed |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
 ### `likes`
 
 | column name | data type | details |
 | ---- | ------ | ----- |
-| id | string | not null, primary key |
-| event_id | string | not null, indexed, unique [liker_id] |
-| liker_id | string | not null, indexed |
+| id | bigint | not null, primary key |
+| event_id | bigint | not null, indexed, unique [liker_id] |
+| liker_id | bigint | not null, indexed |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
@@ -41,9 +51,9 @@
 
 | column name | data type | details |
 | ---- | ------ | ----- |
-| id | string | not null, primary key |
-| creator_id | string | not null, indexed, unique [follower_id]|
-| follower_id | string | not null, indexed |
+| id | bigint | not null, primary key |
+| creator_id | bigint | not null, indexed, unique [follower_id]|
+| follower_id | bigint | not null, indexed |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
