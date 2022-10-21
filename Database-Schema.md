@@ -29,6 +29,7 @@
 | event_date | datetime | not null, indexed |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+* `author_id` references `users`
 * `has_many tickets`
 * `belongs_to creator`
 * `has_many likes`
@@ -44,6 +45,8 @@
 | owner_id | bigint | not null, indexed |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+* `event_id` references `events`
+* `owner_id` references `users`
 * `belongs_to event`
 * `belongs_to user`
 
@@ -56,6 +59,8 @@
 | liker_id | bigint | not null, indexed |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+* `event_id` references `events`
+* `liker_id` references `users`
 * `belongs_to event`
 * `belongs_to user`
 
@@ -68,6 +73,8 @@
 | follower_id | bigint | not null, indexed |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+* `creator_id` references `users`
+* `follower_id` references `users`
 * `belongs_to event_creator`
 * `belongs_to user`
 
