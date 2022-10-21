@@ -22,7 +22,7 @@
 | column name | data type | details |
 | ---- | ------ | ----- |
 | id | bigint | not null, primary key |
-| author_id | bigint | not null, indexed |
+| author_id | bigint | not null, indexed, foreign key |
 | title | string | not null, indexed |
 | description | string |  |
 | location | string | not null, indexed |
@@ -41,8 +41,8 @@
 | ---- | ------ | ----- |
 | id | bigint | not null, primary key |
 | event_title | string | not null, primary key |
-| event_id | bigint | not null, indexed |
-| owner_id | bigint | not null, indexed |
+| event_id | bigint | not null, indexed, foreign key |
+| owner_id | bigint | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * `event_id` references `events`
@@ -55,8 +55,8 @@
 | column name | data type | details |
 | ---- | ------ | ----- |
 | id | bigint | not null, primary key |
-| event_id | bigint | not null, indexed, unique [liker_id] |
-| liker_id | bigint | not null, indexed |
+| event_id | bigint | not null, indexed, unique [liker_id], foreign key |
+| liker_id | bigint | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * `event_id` references `events`
@@ -69,8 +69,8 @@
 | column name | data type | details |
 | ---- | ------ | ----- |
 | id | bigint | not null, primary key |
-| creator_id | bigint | not null, indexed, unique [follower_id]|
-| follower_id | bigint | not null, indexed |
+| creator_id | bigint | not null, indexed, unique [follower_id], foreign key|
+| follower_id | bigint | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * `creator_id` references `users`
