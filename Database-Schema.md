@@ -40,7 +40,6 @@
 | column name | data type | details |
 | ---- | ------ | ----- |
 | id | bigint | not null, primary key |
-| event_title | string | not null, primary key |
 | event_id | bigint | not null, indexed, foreign key |
 | owner_id | bigint | not null, indexed, foreign key |
 | created_at | datetime | not null |
