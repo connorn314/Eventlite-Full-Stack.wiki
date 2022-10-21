@@ -11,7 +11,11 @@
 | session_token | string | not null, indexed, unique |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-
+* `has_many events`
+* `has_many likes`
+* `has_many follows`
+* `has_many followers`
+* `has_many tickets`
 
 ### `events`
 
@@ -25,6 +29,10 @@
 | event_date | datetime | not null, indexed |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+* `has_many tickets`
+* `belongs_to creator`
+* `has_many likes`
+
 
 ### `tickets`
 
@@ -36,6 +44,8 @@
 | owner_id | bigint | not null, indexed |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+* `belongs_to event`
+* `belongs_to user`
 
 ### `likes`
 
@@ -46,6 +56,8 @@
 | liker_id | bigint | not null, indexed |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+* `belongs_to event`
+* `belongs_to user`
 
 ### `follows`
 
@@ -56,6 +68,8 @@
 | follower_id | bigint | not null, indexed |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+* `belongs_to event_creator`
+* `belongs_to user`
 
 
 
