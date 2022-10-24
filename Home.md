@@ -3,6 +3,7 @@ Welcome to the Eventlite-Full-Stack wiki!
 
 # Eventlite Proposal
 
+[Live site](https://github.com/connorn314/Eventlite-Full-Stack)
 
 + [Feature List](feature-list)
 + [Schema](database-schema)
