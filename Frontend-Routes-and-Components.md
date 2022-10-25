@@ -13,7 +13,7 @@
   + `EventIndex`
     + `EventIndexItem`
   + `TicketIndex`
-    + `TicketIndexItem
+    + `TicketIndexItem`
 + `/events/new`
   + `EventForm`
 + `/events/:eventId`
