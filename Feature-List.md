@@ -1,5 +1,7 @@
 # Feature List
 
+Eventlite, an Eventbrite clone, is a platform that allows for the browsing, creation, and promotion of events both online and in person.
+
 ### 1. Hosting on Heroku (10/31/22)
 
 ### 2. User Authentication and Account Creation (with demo user) (10/31/22, 2 days)
