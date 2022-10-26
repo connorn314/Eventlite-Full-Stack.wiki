@@ -26,7 +26,8 @@
 | title | string | not null, indexed |
 | description | string |  |
 | location | string | not null, indexed |
-| event_date | datetime | not null, indexed |
+| event_start_date | datetime | not null, indexed |
+| event_end_date | datetime | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * `author_id` references `users`
